@@ -41,6 +41,7 @@ This is a React-based frontend application designed to provide a modern, intuiti
 
 ### The frontend components map directly to the Backend Business APIs as follows:
 | Component | Backend Endpoint | Method | Trigger |
+| :--- | :--- | :--- | :--- | :--- |
 | Auth | /auth/register | POST | "Sign Up" button click |
 | Auth | /auth/login | POST | "Login" button click |
 | ReceiptUpload | /receipts/analyses | POST | File selection (Multipart/form-data) |
