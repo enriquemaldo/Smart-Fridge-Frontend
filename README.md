@@ -40,16 +40,16 @@ This is a React-based frontend application designed to provide a modern, intuiti
 ## 2. Component Integration (API Mapping)
 
 ### The frontend components map directly to the Backend Business APIs as follows:
-
-Component	Backend Endpoint	Method	Trigger
-Auth	/auth/register	POST	"Sign Up" button click
-Auth	/auth/login	POST	"Login" button click
-ReceiptUpload	/receipts/analyses	POST	File selection (Multipart/form-data)
-ReceiptUpload	/inventories	POST	"Confirm & Sync" after manual review
-FridgeDashboard	/inventories	GET	Initial page load (useEffect)
-FridgeDashboard	/inventories	PATCH	Manual "Edit" save button
-FridgeDashboard	/inventories	DELETE	"Trash" icon click
-FridgeDashboard	/inventories/recommendations	POST	"Ask AI" button with user_goal
+| Component | Endpoint | Method | Trigger |
+| :--- | :--- | :--- | :--- |
+| Auth | `/auth/register` | POST | "Sign Up" button click |
+| Auth | `/auth/login` | POST | "Login" button click |
+| ReceiptUpload | `/receipts/analyses` | POST | File selection (Multipart/form-data) |
+| ReceiptUpload | `/inventories` | POST | "Confirm & Sync" after manual review |
+| FridgeDashboard| `/inventories` | GET | Initial page load (useEffect) |
+| FridgeDashboard | `/inventories` | PATCH | Manual "Edit" save button |
+| FridgeDashboard| `/inventories` | DELETE | "Trash" icon click |
+| FridgeDashboard | `/inventories/recommendations` | POST | "Ask AI" button with user_goal |
 
 ---
 
