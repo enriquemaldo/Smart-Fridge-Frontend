@@ -101,7 +101,6 @@ const ReceiptUpload = () => {
                     <option value="pcs">pcs</option>
                     <option value="kg">kg</option>
                     <option value="ml">ml</option>
-                    <option value="lbs">lbs</option>
                 </select>
                 <button onClick={() => setItems(items.filter((_, i) => i !== idx))} className="text-gray-300 hover:text-red-500 transition-colors">
                   <Trash2 size={18} />
